@@ -1,0 +1,8 @@
+[ {
+  "id" : 1,
+  "produto" : null,
+  "categoria" : null,
+  "valorUnitario" : 0.0,
+  "quantidade" : 0,
+  "valorTotal" : 0.0
+} ]
